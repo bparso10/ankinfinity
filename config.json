@@ -1,0 +1,11 @@
+{
+  "openai_api_key": "",
+  "default_model": "gpt-5",
+  "verbosity": "low",
+  "reasoning_effort": "high",
+  "enable_web_search": true,
+  "search_context_size": "medium",
+  "auto_send_on_card_flip": false,
+  "include_card_context": true,
+  "sidebar_visible": false
+}

@@ -1,0 +1,12 @@
+{
+  "package": "anki_gpt_chat_sidebar",
+  "name": "GPT AI Chat Sidebar",
+  "author": "Anki GPT Development Team",
+  "homepage": "https://github.com/bparso10/ankinfinity",
+  "conflicts": [],
+  "min_point_version": 250000,
+  "max_point_version": 0,
+  "branch_index": 0,
+  "mod": 0,
+  "human_version": "1.0.0"
+}
